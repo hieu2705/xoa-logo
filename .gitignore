@@ -1,0 +1,7 @@
+__pycache__/
+build/
+dist/
+*.spec
+da_xoa/
+*.png
+*.jpg
